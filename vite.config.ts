@@ -20,7 +20,7 @@ export default defineConfig({
     outDir: "dist", // Adjusted for repro
     emptyOutDir: true,
     minify: false,
-    rollupOptions: {
+    rolldownOptions: {
       input: './src/index.tsx',
     }
   },

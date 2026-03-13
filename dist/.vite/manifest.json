@@ -1,34 +1,8 @@
 {
-  "_jsx-runtime-TULtkvNU.js": {
-    "file": "assets/jsx-runtime-TULtkvNU.js",
-    "name": "jsx-runtime"
-  },
-  "src/Errors/NotFound.tsx": {
-    "file": "assets/NotFound-Ck_3-kbz.js",
-    "name": "NotFound",
-    "src": "src/Errors/NotFound.tsx",
-    "isDynamicEntry": true,
-    "imports": [
-      "_jsx-runtime-TULtkvNU.js"
-    ]
-  },
-  "src/Foo/Bar.tsx": {
-    "file": "assets/Bar-CPzg7Oye.js",
-    "name": "Bar",
-    "src": "src/Foo/Bar.tsx",
-    "isDynamicEntry": true,
-    "imports": [
-      "_jsx-runtime-TULtkvNU.js"
-    ]
-  },
   "src/index.tsx": {
-    "file": "assets/index-I8n18MXk.js",
+    "file": "assets/index-DFpg94Xo.js",
     "name": "index",
     "src": "src/index.tsx",
-    "isEntry": true,
-    "dynamicImports": [
-      "src/Errors/NotFound.tsx",
-      "src/Foo/Bar.tsx"
-    ]
+    "isEntry": true
   }
 }

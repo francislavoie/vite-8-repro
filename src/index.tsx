@@ -1,6 +1,6 @@
 import { createRoot } from "react-dom/client";
 import { createElement } from "react";
-import { AdminConfig, IdMap } from "./types";
+import type { AdminConfig, IdMap } from "./types";
 
 // Map the pages to their built files
 const modules = import.meta.glob("./!(stories|types|Common|lib|const|admin-ui)/*!(spec|test|stories).tsx") as Record<
